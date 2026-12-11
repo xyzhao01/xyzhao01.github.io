@@ -31,6 +31,9 @@ My current work focuses on: **Personalized LLMs**, **Memory of LLM-based Agents*
 
 ## News
 <div class="news-container">
+  <div class="news-item">🎉 2026.12: Organizing a SIGIR-AP workshop!</div>
+  <div class="news-item">🎉 2026.11: One paper accepted by TOIS!</div>
+  <div class="news-item">🎉 2026.11: One paper accepted by KDD 2027!</div>
   <div class="news-item">🎉 2026.08: Two papers accepted by EMNLP 2026!</div>
   <div class="news-item">🎉 2026.08: One short paper accepted by RecSys 2026!</div>
   <div class="news-item">🎉 2026.05: Two papers accepted by KDD 2026!</div>

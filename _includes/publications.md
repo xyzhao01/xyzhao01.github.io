@@ -1,5 +1,13 @@
 ## Selected Recent Publications ([Full List](https://scholar.google.com/citations?user=rtLHw6QAAAAJ)) (* Equal Contribution, † Mentorship)
 
+1. **Reinforced Strategy Optimization for Conversational Recommender Systems via Network-of-Experts**  
+  **Xiaoyan Zhao**, Ming Yan, Yang Zhang, Yang Deng, Jian Wang, Fengbin Zhu, Yilun Qiu, Hong Cheng, Tat-Seng Chua  
+  *ACM Transactions on Information Systems (ACM TOIS)*
+  
+1. **Causality-Guided Proactive Deep Research for Personalized Medication Recommendation**  
+  **Xiaoyan Zhao**, Xiang Li, Zipeng Zhan, Chunyuan Zheng, Yang Zhang, Weihao Liu, Haoxuan Li, Tat-Seng Chua  
+  *ACM SIGKDD Conference on Knowledge Discovery and Data Mining (KDD), 2027*
+
 1. **Re2A: Situated Conversational Recommendation via Rubric-based Preference Reasoning and Alignment**  
   Dongding Lin, Jian Wang, **Xiaoyan Zhao**, Wenjie Li  
   *EMNLP 2026（CCF B）*  

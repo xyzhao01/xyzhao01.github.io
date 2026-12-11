@@ -11,11 +11,15 @@
 
 1. **PILA'26: Personal Intelligence in Agentic AI Era**  
    Organizer: **Xiaoyan Zhao**, Yang Zhang, Moxin Li, Chongming Gao, Pengyang Shao, Wenjie Wang, Hong Cheng, Fuli Feng, Yongfeng Zhang, Yang Song  
-   KDD 2026 Workshop, (<a href="https://pila26-workshop.github.io/#" target="_blank">Web Page</a>)
+   KDD 2026 Workshop, (<a href="https://pila26-workshop.github.io/#" target="_blank">Website</a>)
 2. **LLM Personalization: Foundations, Breakthroughs, and Frontiers**  
    Organizer: 
    **Xiaoyan Zhao**, Xinyu Lin, Chengbing Wang, Zeyu Zhang, Bohao Wang, Yang Zhang, Wenjie Wang, Fuli Feng  
-   SIGIR 2026 Tutorial
+   SIGIR 2026 Tutorial, ([Website](https://llm-personalization.github.io/SIGIR2026/), [Slides](https://llm-personalization.github.io/SIGIR2026/SIGIR26%20PLLM%20Tutorial%20Final.pdf))
 3. **The 2nd Workshop on LLM Agents for Social Simulation: Fundamental Challenges and Real-World Applications**  
    Organizer: Yige Yuan, Haowen Gao, Bingbing Xu, Liang Pang, Yu Zhao, Shasha Guo, **Xiaoyan Zhao**, An Zhang, Junming Huang, Zhongyu Wei  
-   CIKM 2026 Workshop, (<a href="https://lassworkshop26.github.io/" target="_blank">Web Page</a>)
+   CIKM 2026 Workshop, (<a href="https://lassworkshop26.github.io/" target="_blank">Website</a>)
+4. **TRUST-Search 2026: Workshop on Trustworthy Reasoning Using Search and Tools**  
+   Organizer: Lei Zhang, Xin Shen, Tat-Seng Chua, Xiangyu Zhao  
+   Program Committee: Yanyan Lan, Qidong Liu, Yunshan Ma, Tan Minh Nguyen, Vincent Y. F. Tan, Jun Xu, Huan Yang, **Xiaoyan Zhao**  
+   SIGIR-AP 2026 Workshop, (<a href="https://trust-search-2026.github.io/workshop-sigir-ap-2026/" target="_blank" rel="noopener">Website</a>)
