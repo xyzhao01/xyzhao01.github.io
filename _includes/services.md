@@ -26,4 +26,5 @@
 
 ## Talks & Panels
 
-- **Panel Speaker** at TRUST-Search 2026, SIGIR-AP 2026 Workshop, December 13, 2026 ([Program](https://trust-search-2026.github.io/workshop-sigir-ap-2026/#program))
+- **Panel Speaker** at TRUST-Search 2026, SIGIR-AP 2026 Workshop  
+  December 13, 2026 · Nanyang Executive Centre, Singapore ([Program](https://trust-search-2026.github.io/workshop-sigir-ap-2026/#program))
