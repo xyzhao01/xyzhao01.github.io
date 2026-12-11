@@ -22,4 +22,5 @@
 4. **TRUST-Search 2026: Workshop on Trustworthy Reasoning Using Search and Tools**  
    Organizer: Lei Zhang, Xin Shen, Tat-Seng Chua, Xiangyu Zhao  
    Program Committee: Yanyan Lan, Qidong Liu, Yunshan Ma, Tan Minh Nguyen, Vincent Y. F. Tan, Jun Xu, Huan Yang, **Xiaoyan Zhao**  
+   Panel Speaker: **Xiaoyan Zhao** ([Program](https://trust-search-2026.github.io/workshop-sigir-ap-2026/#program))  
    SIGIR-AP 2026 Workshop, (<a href="https://trust-search-2026.github.io/workshop-sigir-ap-2026/" target="_blank" rel="noopener">Website</a>)
