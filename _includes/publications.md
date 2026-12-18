@@ -1,5 +1,29 @@
 ## Selected Recent Publications ([Full List](https://scholar.google.com/citations?user=rtLHw6QAAAAJ)) (* Equal Contribution, † Mentorship)
 
+1. **Preference-Aware Rubric Learning for Personalized Evaluation**  
+  Yilun Qiu, **Xiaoyan Zhao**, Yang Zhang, Yuxin Chen, Cilin Yan, Jiayin Cai, Xiaolong Jiang, Yoko Yamakata  
+  *ICLR 2027* 
+
+1. **Using Context Is Not Enough: Test-Time Training for Personalized Reward Modeling**  
+  Bohao Wang, **Xiaoyan Zhao**, Yang Zhang, Jinghang Guo, Chun Chen, Can Wang, Jiawei Chen  
+  *ICLR 2027* 
+
+1. **Rubric-Aware On-Policy Self-Distillation for LLM Personalization**  
+  Yilun Qiu, **Xiaoyan Zhao**, Chengbing Wang, Cilin Yan, Rui Zu, Wanyang Zhang, Xiaolong Jiang, Jiayin Cai, Yang Zhang  
+  *ICLR 2027* 
+
+1. **Learning to Accumulate Knowledge with Mutual Information**  
+  Yuyang Zhao, Lizi Liao, Leyang Shen, **Xiaoyan Zhao**, Yang Zhang, Fuli Feng, Xiangnan He  
+  *ICLR 2027* 
+
+1. **Dynamic Skill Lifecycle Management for Agentic Reinforcement Learning**  
+  Junhao Shen, Teng Zhang, **Xiaoyan Zhao**, Hong Cheng  
+  *ICLR 2027*
+
+1. **SWE-Clar: Can Coding Agents Clarify Incomplete Client Requirements and Deliver Greenfield Software?**  
+  Jialei Li, Dingxian Wang, **Xiaoyan Zhao**†, Yimeng Bai, Xuanyi Zhu, Yang Zhang, Chao Yin, Wentao Shi, Ganesh Prabhu, Karthik Gomadam Rajagopal, Brett Levert, Darvin Yi, Andrew Rabinovich, Zhao Chen  
+  *ICLR 2027* 
+
 1. **Reinforced Strategy Optimization for Conversational Recommender Systems via Network-of-Experts**  
   **Xiaoyan Zhao**, Ming Yan, Yang Zhang, Yang Deng, Jian Wang, Fengbin Zhu, Yilun Qiu, Hong Cheng, Tat-Seng Chua  
   *ACM Transactions on Information Systems (ACM TOIS)*
