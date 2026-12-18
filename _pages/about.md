@@ -33,6 +33,7 @@ My current work focuses on: **Personalized LLMs**, **Memory of LLM-based Agents*
 <div class="news-container">
   <div class="news-item">🎉 2026.12: Six papers accepted by ICLR 2027! Thanks to all our co-authors!</div>
   <div class="news-item">🎉 2026.12: Serving as a program committee member for <a href="https://trust-search-2026.github.io/workshop-sigir-ap-2026/">TRUST-Search 2026: Workshop on Trustworthy Reasoning Using Search and Tools</a> at SIGIR-AP 2026.</div>
+  <div class="news-item">🎉 2026.11: Received the CUHK Outstanding Students Awards!</div>
   <div class="news-item">🎉 2026.11: One paper accepted by TOIS!</div>
   <div class="news-item">🎉 2026.11: One paper accepted by KDD 2027!</div>
   <div class="news-item">🎉 2026.08: Two papers accepted by EMNLP 2026!</div>
