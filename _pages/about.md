@@ -7,8 +7,9 @@ redirect_from:
   - /about.html
 ---
 
-I am currently a Research Fellow at the National University of Singapore. I work with [Prof. Tat-Seng Chua](https://www.chuatatseng.com/) at the [NExT++ Research Center](https://www.nextcenter.org/) in the School of Computing, and with [Prof. Jose M. Valderas](https://discovery.nus.edu.sg/19962-jose-m-valderas) at [CRiHSP](https://medicine.nus.edu.sg/crihsp/) in NUS Yong Loo Lin School of Medicine. I received my Ph.D. from the Chinese University of Hong Kong, supervised by [Prof. Hong Cheng](https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/). Prior to my Ph.D., I received my master's degree from the University of Chinese Academy of Sciences (UCAS), where I was a member of [SIAT-NLP](https://github.com/siat-nlp) and was supervised by [Prof. Min Yang](https://minyang.me/). 
+I am currently a Research Fellow at the National University of Singapore. I work with [Prof. Tat-Seng Chua](https://www.chuatatseng.com/) at the [NExT++ Research Center](https://www.nextcenter.org/) in the School of Computing. I received my Ph.D. from the Chinese University of Hong Kong, supervised by [Prof. Hong Cheng](https://www.se.cuhk.edu.hk/people/academic-staff/prof-cheng-hong/). Prior to my Ph.D., I received my master's degree from the University of Chinese Academy of Sciences (UCAS), where I was a member of [SIAT-NLP](https://github.com/siat-nlp) and was supervised by [Prof. Min Yang](https://minyang.me/). 
 
+<!-- and with [Prof. Jose M. Valderas](https://discovery.nus.edu.sg/19962-jose-m-valderas) at [CRiHSP](https://medicine.nus.edu.sg/crihsp/) in NUS Yong Loo Lin School of Medicine. -->
 ## Research Interest
 
 My vision is to build AI agents that truly understand individuals, accumulate meaningful memory over time, and behave reliably in the real world. I believe personalized and trustworthy intelligence will be key to unlocking the full potential of LLMs in consequential domains such as healthcare and beyond.
